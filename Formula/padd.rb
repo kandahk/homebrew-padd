@@ -1,28 +1,28 @@
 class Padd < Formula
   desc "AI-assisted terminal: type # and plain English to get commands. Bring your own key"
   homepage "https://github.com/kandahk/padd"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kandahk/padd/releases/download/v0.1.4/padd-v0.1.4-aarch64-apple-darwin.tar.gz"
-      sha256 "753b0e2262c4dfa1cb59ee8d5fa6c814a961e938afe18ed4aa17d7e1e661c241"
+      url "https://github.com/kandahk/padd/releases/download/v0.1.5/padd-v0.1.5-aarch64-apple-darwin.tar.gz"
+      sha256 "1ef77afc38777db5381d1bd4a9badb8564026c1594a010174f54201d4f897689"
     end
     on_intel do
-      url "https://github.com/kandahk/padd/releases/download/v0.1.4/padd-v0.1.4-x86_64-apple-darwin.tar.gz"
-      sha256 "1a4d8f4f3138292a7b5f5535125ecaec2baa2013bdf0005832b26c6a4d7840a7"
+      url "https://github.com/kandahk/padd/releases/download/v0.1.5/padd-v0.1.5-x86_64-apple-darwin.tar.gz"
+      sha256 "d80657f3fce97ae9ae7bbc16b079cff5b463d7280b055231b78aa1f2f2ba0fd3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kandahk/padd/releases/download/v0.1.4/padd-v0.1.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e0085c500f55012c311a00d531b1fbad330aca74b61b44ba48a717cef607a244"
+      url "https://github.com/kandahk/padd/releases/download/v0.1.5/padd-v0.1.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "195d99d0b8db3aff1cc9ef4f43c14f2d76c879d920c508b13a1da6acc322fc11"
     end
     on_intel do
-      url "https://github.com/kandahk/padd/releases/download/v0.1.4/padd-v0.1.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4ecaa06137e58f2e492187583a30f788d6303f504d0fea7faf292183ec7f7181"
+      url "https://github.com/kandahk/padd/releases/download/v0.1.5/padd-v0.1.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7bce27c3d30b54617f864de7f76952ce2076d85fafa90d1c3a973cc00db6c96c"
     end
   end
 
